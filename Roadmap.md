@@ -10,7 +10,7 @@ Feel free to file issues or pull requests if you have any questions, concerns, o
 
 This version represents the final version of the ChemKED database format for ignition delay experiments.
 
- * Define `species` object with either identifier (e.g., InChI) or elemental makeup: issue #8
+ * Define `species` object with either identifier (e.g., InChI) or elemental makeup: [#8](../../issues/8)
 
 ### v1.0
 
@@ -21,14 +21,14 @@ This version represents the final version of the ChemKED database format for ign
 
 ### v0.1:
 
- * rename package to PyKED to avoid confusion with ChemKED file format: issue #15
- * Check for extra authors in `reference` field: issue #11
- * More stringent author name validation with DOI: issue #12
- * pandas DataFrame output
+ * rename package to PyKED to avoid confusion with ChemKED file format: [#15](../../issues/15)
+ * Check for extra authors in `reference` field: [#11](../../issues/11)
+ * More stringent author name validation with DOI: [#12](../../issues/12)
+ * pandas DataFrame output: [#6](../../issues/6)
  * Add support for version comparisons with database formats
 
 ### v1.0
 
- * support for DataCite DOIs: issue #9
+ * support for DataCite DOIs: [#9](../../issues/9)
  * Support for laminar flame experiments
  * Support for flow reactor experiments
