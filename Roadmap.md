@@ -1,5 +1,3 @@
-# Roadmap
-
 An overview of what the core ChemKED development team is planning to work on over the next few months.
 
 This is a living document, and will evolve as our priorities shift and grow. This outlines our major priorities, but is more a general guideline of where we plan to go rather than a strict timeline.
