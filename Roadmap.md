@@ -16,6 +16,7 @@ This version represents the final version of the ChemKED database format for ign
 
  * Support for laminar flame experiments
  * Support for flow reactor experiments
+ * Support for species measurements in shock tubes
 
 ## PyKED package
 
@@ -32,3 +33,4 @@ This version represents the final version of the ChemKED database format for ign
  * support for DataCite DOIs: [#9](../../issues/9)
  * Support for laminar flame experiments
  * Support for flow reactor experiments
+ * Support for species measurements in shock tubes
