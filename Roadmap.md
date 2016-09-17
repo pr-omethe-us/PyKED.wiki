@@ -25,7 +25,7 @@ This version represents the final version of the ChemKED database format for ign
  * <s>rename package to PyKED to avoid confusion with ChemKED file format: [#15](../../issues/15)</s>
  * Check for extra authors in `reference` field: [#11](../../issues/11)
  * <s>pandas DataFrame output: [#6](../../issues/6)</s>
- * Add support for version comparisons with database formats [#11](../../issues/22)
+ * Add support for version comparisons with database formats [#22](../../issues/22)
 
 ### v1.0
 
