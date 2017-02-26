@@ -10,7 +10,7 @@ Feel free to file issues or pull requests if you have any questions, concerns, o
 
 This version represents the final version of the ChemKED database format for ignition delay experiments.
 
- * Define `species` object with either identifier (e.g., InChI) or elemental makeup: [#8](../issues/8)
+ * <s>Define `species` object with either identifier (e.g., InChI) or elemental makeup: [#8](../issues/8)</s>
  * Uncertanties [#30](../issues/30)
 
 ### v1.0
