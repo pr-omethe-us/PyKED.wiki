@@ -10,8 +10,8 @@ Feel free to file issues or pull requests if you have any questions, concerns, o
 
 This version represents the final version of the ChemKED database format for ignition delay experiments.
 
- * Define `species` object with either identifier (e.g., InChI) or elemental makeup: [#8](../../issues/8)
- * Uncertanties
+ * Define `species` object with either identifier (e.g., InChI) or elemental makeup: [#8](../issues/8)
+ * Uncertanties [#30](../issues/30)
 
 ### v1.0
 
@@ -26,7 +26,7 @@ This version represents the final version of the ChemKED database format for ign
  * <s>rename package to PyKED to avoid confusion with ChemKED file format: [#15](../issues/15)</s>
  * <s>Check for extra authors in `reference` field: [#11](../issues/11)</s>
  * <s>pandas DataFrame output: [#6](../issues/6)</s>
- * Uncertainty information
+ * Uncertainty information [#30](../issues/30)
 
 ### v1.0
 
