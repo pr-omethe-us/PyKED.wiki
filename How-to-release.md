@@ -2,12 +2,12 @@ This document includes the steps necessary in cutting a new release:
 
 1. Update the version number in `pyked/_version.py`
 2. Create a new h2 header (`##`) and section in `CHANGELOG.md` and move the list of `Unreleased` changes there. Update the links at the bottom of that file.
-3. Bump version in `CITATION.md` in both citation examples.
+3. Bump version in `CITATION.md` in both citation examples, and add DOI for prior version to list at the bottom.
 4. Add new version to `chemked-version` list in `pyked/schemas/chemked_schema.yaml`
 5. Add, commit, and push the changes to these files:
 ```
 $ git add CHANGELOG.md CITATION.md pyked/_version.py pyked/schemas/chemked_schema.yaml
-$ git commit
+$ git commit -m ':gem: Release v#.#.#'
 $ git push upstream
 ```
 6. Tag the commit, and push:
