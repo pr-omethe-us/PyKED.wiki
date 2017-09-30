@@ -11,6 +11,7 @@ Feel free to file issues or pull requests if you have any questions, concerns, o
  * Support for laminar flame experiments
  * Support for flow reactor experiments
  * Support for species measurements in shock tubes
+ * Support for jet-stirred reactor experiments
 
 ## PyKED package
 
@@ -22,3 +23,4 @@ Feel free to file issues or pull requests if you have any questions, concerns, o
  * Support for laminar flame experiments
  * Support for flow reactor experiments
  * Support for species measurements in shock tubes
+ * Support for jet-stirred reactor experiments
