@@ -8,10 +8,10 @@ Feel free to file issues or pull requests if you have any questions, concerns, o
 
 ### v1.0
 
- * Support for laminar flame experiments
- * Support for flow reactor experiments
+ * Support for laminar flame experiments: flame speed measurements
+ * Support for flow reactor experiments: speciation measurements (function of distance/temperature)
  * Support for species measurements in shock tubes
- * Support for jet-stirred reactor experiments
+ * Support for jet-stirred reactor experiments: speciation measurements (function of temperature)
 
 ## PyKED package
 
