@@ -23,7 +23,13 @@ __version_info__ = (#, #, #+1, 'a1')
 9. Get the new DOI that Zenodo just minted for you from https://doi.org/10.5281/zenodo.597935
 10. Add this new DOI to the list at the end of `CITATION.md`
 11. Add the new release to the `pyked/docs/releases.rst` file, including the documentation link, release link, and Zenodo DOI
-12. ⚡️ You're done! Enjoy your new version of PyKED!
+12. Add, commit, and push the changes to these files:
+```
+git add CITATION.md pyked/docs/releases.rst pyked/_version.py
+git commit -m 'Back to development'
+git push upstream
+```
+13. ⚡️ You're done! Enjoy your new version of PyKED!
 
 Notes:
 1. If Travis seems to stop uploading conda packages, check whether the token from anaconda.org has expired
